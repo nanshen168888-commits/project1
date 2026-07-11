@@ -1,0 +1,18 @@
+﻿<template>
+  <div class="blank-layout">
+    <router-view />
+  </div>
+</template>
+
+<script setup>
+</script>
+
+<style scoped>
+.blank-layout {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f2f5;
+}
+</style>
